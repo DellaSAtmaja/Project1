@@ -68,8 +68,54 @@ data/processed/superstore_cleaned.csv
 ## Output
 
 - Notebook Python: `notebooks/01_sales_performance_analysis.ipynb`
+- Executed notebook: `notebooks/01_sales_performance_analysis_executed.ipynb`
 - SQL queries: `sql/sales_performance_queries.sql`
 - Insight report: `reports/sales_performance_insight_summary.md`
+
+## KPI Utama
+
+| Metric | Value |
+|---|---:|
+| Total Revenue | $2,297,200.86 |
+| Total Profit | $286,397.02 |
+| Overall Profit Margin | 12.47% |
+| Total Orders | 5,009 |
+| Total Customers | 793 |
+| Average Order Value | $458.61 |
+
+## Key Insights
+
+- **Technology** menjadi kategori terkuat dengan revenue **$836,154.03**, profit **$145,454.95**, dan margin **17.40%**.
+- **West** adalah wilayah dengan performa terbaik: revenue **$725,457.82**, profit **$108,418.45**, dan margin **14.94%**.
+- **Consumer** menghasilkan revenue segment terbesar, tetapi **Home Office** memiliki margin profit tertinggi sebesar **14.03%**.
+- Bulan revenue tertinggi adalah **November 2017**, sedangkan bulan profit tertinggi adalah **Desember 2016**.
+- Terdapat **125 produk** dengan sales tinggi tetapi profit nol atau negatif, sehingga perlu evaluasi discount dan pricing.
+
+## Visual Preview
+
+### Monthly Revenue and Profit Trend
+
+![Monthly Revenue and Profit Trend](assets/monthly_revenue_profit_trend.png)
+
+### Revenue by Category
+
+![Revenue by Category](assets/category_revenue.png)
+
+### Profit by Region
+
+![Profit by Region](assets/region_profit.png)
+
+### Revenue vs Profit by Product
+
+![Revenue vs Profit by Product](assets/revenue_vs_profit_products.png)
+
+## Rekomendasi Bisnis
+
+1. Prioritaskan promosi pada produk Technology dengan margin sehat.
+2. Evaluasi produk high-sales-low-profit, terutama yang memiliki discount tinggi.
+3. Gunakan wilayah West sebagai benchmark strategi penjualan untuk wilayah lain.
+4. Pertahankan volume dari Consumer sambil meningkatkan campaign selektif untuk Home Office.
+5. Monitor revenue dan profit secara bersamaan agar pertumbuhan sales tidak mengorbankan profitabilitas.
 
 ## Cara Menjalankan
 
@@ -87,4 +133,4 @@ jupyter notebook notebooks/01_sales_performance_analysis.ipynb
 
 ## Status
 
-Struktur project dan template analisis sudah disiapkan. Analisis final dan insight numerik membutuhkan file dataset `data/raw/superstore.csv`.
+Analisis sudah dijalankan menggunakan Superstore Sales Dataset. Processed dataset, executed notebook, SQL query, dan insight report sudah tersedia secara lokal.

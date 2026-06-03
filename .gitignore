@@ -3,12 +3,18 @@ __pycache__/
 *.pyc
 .DS_Store
 Thumbs.db
+.ipython/
+.jupyter/
+assets/matplotlib_cache/
 
 # Keep raw datasets local unless intentionally added.
 data/raw/*.csv
 data/raw/*.xlsx
 data/raw/*.xls
+!data/raw/superstore.csv
 
 # Generated analysis outputs.
 data/processed/*.csv
 notebooks/*_executed.ipynb
+!data/processed/superstore_cleaned.csv
+!notebooks/01_sales_performance_analysis_executed.ipynb
